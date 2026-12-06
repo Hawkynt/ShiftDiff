@@ -103,3 +103,9 @@ cannot, commit the captured expected output with a note saying what produced it.
   headless Avalonia (xunit v3) and can render frames to `SHIFTDIFF_SHOTS`.
 
 Run `dotnet test` before every commit.
+
+## Merging
+
+Every pull request merges through the **merge train** once its gate run is green — the
+owner's pull requests automatically, anybody else's after the owner comments `/merge`.
+Never push to `main`, never merge by hand. A red batch comes back as a failed `train/full` status and a comment with the run link.
